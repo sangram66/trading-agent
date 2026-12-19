@@ -433,7 +433,7 @@
     "written_at": "2026-12-19T01:28:27.264227+00:00"
   },
   "bronze/stock_aapl": {
-    "bytes": 1204987,
+    "bytes": 1275878,
     "columns": [
       "date",
       "open",
@@ -448,8 +448,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "3333972c6e517f0b",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "6992283e6e561b94",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -467,11 +467,12 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance AAPL",
-    "written_at": "2026-12-12T17:43:19.500383+00:00"
+    "written_at": "2026-12-19T08:53:46.659373+00:00"
   },
   "bronze/stock_amd": {
     "bytes": 55067,
@@ -499,7 +500,7 @@
     "written_at": "2026-08-26T22:08:04.184010+00:00"
   },
   "bronze/stock_amzn": {
-    "bytes": 926270,
+    "bytes": 980697,
     "columns": [
       "date",
       "open",
@@ -514,8 +515,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "3caba19aee32f637",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "d7bad158f88e238e",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -533,14 +534,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance AMZN",
-    "written_at": "2026-12-12T17:43:28.954538+00:00"
+    "written_at": "2026-12-19T08:53:54.675139+00:00"
   },
   "bronze/stock_avgo": {
-    "bytes": 1138067,
+    "bytes": 1209115,
     "columns": [
       "date",
       "open",
@@ -555,8 +557,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "1d016f8fa5be55e5",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "96728b2707f32b31",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -573,14 +575,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance AVGO",
-    "written_at": "2026-12-12T17:43:48.615138+00:00"
+    "written_at": "2026-12-19T08:54:11.788529+00:00"
   },
   "bronze/stock_cost": {
-    "bytes": 1116118,
+    "bytes": 1185960,
     "columns": [
       "date",
       "open",
@@ -595,8 +598,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "038c9b785b7e6655",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "66f8fbc4f03dfbe6",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -613,14 +616,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance COST",
-    "written_at": "2026-12-12T17:43:50.994129+00:00"
+    "written_at": "2026-12-19T08:54:13.825740+00:00"
   },
   "bronze/stock_gld": {
-    "bytes": 849387,
+    "bytes": 902561,
     "columns": [
       "date",
       "open",
@@ -636,8 +640,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "3d6a35290bd5f42a",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "bf43c978fdf977e8",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -654,14 +658,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance GLD",
-    "written_at": "2026-12-12T17:44:00.345399+00:00"
+    "written_at": "2026-12-19T08:54:21.983968+00:00"
   },
   "bronze/stock_goog": {
-    "bytes": 1202973,
+    "bytes": 1273885,
     "columns": [
       "date",
       "open",
@@ -676,8 +681,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "7cd5cc9e17cec897",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "cc745a2c052cb02e",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -695,11 +700,12 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance GOOG",
-    "written_at": "2026-12-12T17:43:26.791431+00:00"
+    "written_at": "2026-12-19T08:53:52.823288+00:00"
   },
   "bronze/stock_hpe": {
     "bytes": 70076,
@@ -727,7 +733,7 @@
     "written_at": "2026-08-26T22:08:11.663599+00:00"
   },
   "bronze/stock_iwm": {
-    "bytes": 1139311,
+    "bytes": 1210680,
     "columns": [
       "date",
       "open",
@@ -743,8 +749,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "f138dcd3112557c0",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "2318368db183e8ab",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -761,14 +767,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance IWM",
-    "written_at": "2026-12-12T17:43:58.038506+00:00"
+    "written_at": "2026-12-19T08:54:19.919197+00:00"
   },
   "bronze/stock_jpm": {
-    "bytes": 1194205,
+    "bytes": 1264446,
     "columns": [
       "date",
       "open",
@@ -783,8 +790,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "6f6005b4014cbefc",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "acbb37858a55c269",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -802,14 +809,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance JPM",
-    "written_at": "2026-12-12T17:43:36.391471+00:00"
+    "written_at": "2026-12-19T08:54:01.184258+00:00"
   },
   "bronze/stock_lly": {
-    "bytes": 1121007,
+    "bytes": 1191071,
     "columns": [
       "date",
       "open",
@@ -824,8 +832,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "1695c5ba57e4023e",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "51e9beb9ff16d1a4",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -842,14 +850,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance LLY",
-    "written_at": "2026-12-12T17:43:46.334172+00:00"
+    "written_at": "2026-12-19T08:54:09.769218+00:00"
   },
   "bronze/stock_meta": {
-    "bytes": 1204973,
+    "bytes": 1275932,
     "columns": [
       "date",
       "open",
@@ -864,8 +873,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "386071e63771a25e",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "edbaf94542941f5d",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -883,14 +892,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance META",
-    "written_at": "2026-12-12T17:43:31.268387+00:00"
+    "written_at": "2026-12-19T08:53:56.705439+00:00"
   },
   "bronze/stock_msft": {
-    "bytes": 1203143,
+    "bytes": 1273917,
     "columns": [
       "date",
       "open",
@@ -905,8 +915,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "4b1f585bdb747015",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "eaa934a629ff60c5",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -924,11 +934,12 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance MSFT",
-    "written_at": "2026-12-12T17:43:22.002114+00:00"
+    "written_at": "2026-12-19T08:53:48.720733+00:00"
   },
   "bronze/stock_mu": {
     "bytes": 71121,
@@ -1006,7 +1017,7 @@
     "written_at": "2026-08-26T22:08:22.998295+00:00"
   },
   "bronze/stock_nvda": {
-    "bytes": 1218463,
+    "bytes": 1290245,
     "columns": [
       "date",
       "open",
@@ -1021,8 +1032,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "60830bca921e525f",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "aca0d372116dfdb9",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -1040,11 +1051,12 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance NVDA",
-    "written_at": "2026-12-12T17:43:24.437084+00:00"
+    "written_at": "2026-12-19T08:53:50.824087+00:00"
   },
   "bronze/stock_oklo": {
     "bytes": 46810,
@@ -1097,7 +1109,7 @@
     "written_at": "2026-08-26T22:08:21.274576+00:00"
   },
   "bronze/stock_qqq": {
-    "bytes": 1144471,
+    "bytes": 1215936,
     "columns": [
       "date",
       "open",
@@ -1113,8 +1125,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "064c0e287273918f",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "b99945ee4130beab",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -1131,11 +1143,12 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance QQQ",
-    "written_at": "2026-12-12T17:43:55.697973+00:00"
+    "written_at": "2026-12-19T08:54:17.870318+00:00"
   },
   "bronze/stock_rgti": {
     "bytes": 49836,
@@ -1213,7 +1226,7 @@
     "written_at": "2026-08-26T22:08:07.971257+00:00"
   },
   "bronze/stock_spy": {
-    "bytes": 1142545,
+    "bytes": 1214114,
     "columns": [
       "date",
       "open",
@@ -1229,8 +1242,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "94cc0e33aea32960",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "569cabb50afd4f94",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -1247,14 +1260,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance SPY",
-    "written_at": "2026-12-12T17:43:53.351731+00:00"
+    "written_at": "2026-12-19T08:54:15.850739+00:00"
   },
   "bronze/stock_tlt": {
-    "bytes": 1138769,
+    "bytes": 1209850,
     "columns": [
       "date",
       "open",
@@ -1270,8 +1284,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "d8acae27d8c91340",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "78f0c9d01dbf9b3a",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -1288,14 +1302,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance TLT",
-    "written_at": "2026-12-12T17:44:02.897421+00:00"
+    "written_at": "2026-12-19T08:54:24.134414+00:00"
   },
   "bronze/stock_tsla": {
-    "bytes": 946036,
+    "bytes": 1001576,
     "columns": [
       "date",
       "open",
@@ -1310,8 +1325,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "06b37bc8780fc2b3",
-    "note": "partitioned \u00b7 17 partitions",
+    "hash": "5a33eb1ed26b32a9",
+    "note": "partitioned \u00b7 18 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-29.parquet",
@@ -1329,11 +1344,12 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 21334,
+    "rows": 22589,
     "source": "yfinance TSLA",
-    "written_at": "2026-12-12T17:43:33.881353+00:00"
+    "written_at": "2026-12-19T08:53:58.892673+00:00"
   },
   "bronze/stock_uec": {
     "bytes": 46135,
@@ -1361,7 +1377,7 @@
     "written_at": "2026-08-26T22:08:15.188192+00:00"
   },
   "bronze/stock_unh": {
-    "bytes": 1119320,
+    "bytes": 1189358,
     "columns": [
       "date",
       "open",
@@ -1376,8 +1392,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "0474252f3d7611d8",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "f36dbd832afe54a4",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -1394,14 +1410,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance UNH",
-    "written_at": "2026-12-12T17:43:41.292623+00:00"
+    "written_at": "2026-12-19T08:54:05.487195+00:00"
   },
   "bronze/stock_v": {
-    "bytes": 1117534,
+    "bytes": 1187396,
     "columns": [
       "date",
       "open",
@@ -1416,8 +1433,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "6885a3eab75332b4",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "4a49a69f370f342e",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -1434,14 +1451,15 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance V",
-    "written_at": "2026-12-12T17:43:38.818164+00:00"
+    "written_at": "2026-12-19T08:54:03.243460+00:00"
   },
   "bronze/stock_xom": {
-    "bytes": 1128075,
+    "bytes": 1198641,
     "columns": [
       "date",
       "open",
@@ -1456,8 +1474,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "fc7faf6b1ad09479",
-    "note": "partitioned \u00b7 16 partitions",
+    "hash": "1bdb35715449e2d1",
+    "note": "partitioned \u00b7 17 partitions",
     "partitions": [
       "2026-08-29.parquet",
       "2026-09-05.parquet",
@@ -1474,11 +1492,12 @@
       "2026-11-21.parquet",
       "2026-11-28.parquet",
       "2026-12-05.parquet",
-      "2026-12-12.parquet"
+      "2026-12-12.parquet",
+      "2026-12-19.parquet"
     ],
-    "rows": 20080,
+    "rows": 21335,
     "source": "yfinance XOM",
-    "written_at": "2026-12-12T17:43:43.625362+00:00"
+    "written_at": "2026-12-19T08:54:07.519122+00:00"
   },
   "bronze/vix_daily": {
     "bytes": 26103761,
