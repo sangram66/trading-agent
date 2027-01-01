@@ -235,14 +235,14 @@
     "written_at": "2026-12-31T02:52:44.849170+00:00"
   },
   "bronze/edgar_tickers": {
-    "bytes": 19282427,
+    "bytes": 19479714,
     "columns": [
       "cik",
       "ticker",
       "title"
     ],
-    "hash": "34d39cbb1e94dd3d",
-    "note": "partitioned \u00b7 92 partitions",
+    "hash": "203d0fb44164321e",
+    "note": "partitioned \u00b7 93 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-27.parquet",
@@ -335,14 +335,15 @@
       "2026-12-26.parquet",
       "2026-12-29.parquet",
       "2026-12-30.parquet",
-      "2026-12-31.parquet"
+      "2026-12-31.parquet",
+      "2027-01-01.parquet"
     ],
-    "rows": 956654,
+    "rows": 966044,
     "source": "SEC EDGAR company_tickers.json",
-    "written_at": "2026-12-31T02:52:45.315413+00:00"
+    "written_at": "2027-01-01T02:59:16.051787+00:00"
   },
   "bronze/sp500_daily": {
-    "bytes": 24571596,
+    "bytes": 24838611,
     "columns": [
       "symbol",
       "date",
@@ -356,8 +357,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "e43c2cd668b2fe54",
-    "note": "partitioned \u00b7 92 partitions",
+    "hash": "bb96ea21ebf40fa1",
+    "note": "partitioned \u00b7 93 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-27.parquet",
@@ -450,11 +451,12 @@
       "2026-12-26.parquet",
       "2026-12-29.parquet",
       "2026-12-30.parquet",
-      "2026-12-31.parquet"
+      "2026-12-31.parquet",
+      "2027-01-01.parquet"
     ],
-    "rows": 462852,
+    "rows": 467883,
     "source": "arch package (bundled)",
-    "written_at": "2026-12-31T02:52:42.580687+00:00"
+    "written_at": "2027-01-01T02:59:15.242125+00:00"
   },
   "bronze/stock_aapl": {
     "bytes": 1346709,
@@ -1543,7 +1545,7 @@
     "written_at": "2026-12-26T09:25:37.336605+00:00"
   },
   "bronze/vix_daily": {
-    "bytes": 28604407,
+    "bytes": 28917118,
     "columns": [
       "symbol",
       "date",
@@ -1555,8 +1557,8 @@
       "knowable_at",
       "retrieved_at"
     ],
-    "hash": "40332b41ee6df745",
-    "note": "partitioned \u00b7 92 partitions",
+    "hash": "280a973548fa9d60",
+    "note": "partitioned \u00b7 93 partitions",
     "partitions": [
       "2026-08-26.parquet",
       "2026-08-27.parquet",
@@ -1649,10 +1651,11 @@
       "2026-12-26.parquet",
       "2026-12-29.parquet",
       "2026-12-30.parquet",
-      "2026-12-31.parquet"
+      "2026-12-31.parquet",
+      "2027-01-01.parquet"
     ],
-    "rows": 854696,
+    "rows": 864044,
     "source": "CBOE via GitHub mirror",
-    "written_at": "2026-12-31T02:52:41.285104+00:00"
+    "written_at": "2027-01-01T02:59:13.872591+00:00"
   }
 }
