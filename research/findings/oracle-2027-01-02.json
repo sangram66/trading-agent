@@ -1,0 +1,1977 @@
+{
+  "run_at": "2027-01-02T10:11:01.971212+00:00",
+  "findings": [
+    {
+      "dataset": "bronze/sp500_daily",
+      "n_obs": 472913,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.15910815828344266,
+        "beta": 0.830083049815976,
+        "persistence": 0.9891912080994187
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "Ljung-Box Q(22) on |r|",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.24848323290946978,
+          "p_garch": 0.08782435129740519
+        },
+        "Excess kurtosis": {
+          "real": 850.1588861077582,
+          "p_garch": 0.93812375249501
+        },
+        "ACF |r| lag 1": {
+          "real": 0.11397249230272292,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 22": {
+          "real": 0.12091836218861343,
+          "p_garch": 0.007984031936127744
+        },
+        "ACF |r| lag 66": {
+          "real": 0.061593164940938784,
+          "p_garch": 0.4431137724550898
+        },
+        "ACF r lag 1": {
+          "real": -0.05392717467916566,
+          "p_garch": 0.08383233532934131
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 179124.52872470493,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.7038057556847379,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 50.3805753713572,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.6621493250342028,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.8675668637093329,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_aapl",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.44886801260678116,
+          "p_garch": 0.9820359281437125
+        },
+        "Excess kurtosis": {
+          "real": 510.5165090089115,
+          "p_garch": 0.8862275449101796
+        },
+        "ACF |r| lag 1": {
+          "real": 0.047229363007401236,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 22": {
+          "real": 0.026724357852099773,
+          "p_garch": 0.031936127744510975
+        },
+        "ACF |r| lag 66": {
+          "real": 0.009503246243666726,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF r lag 1": {
+          "real": 0.006560795886894751,
+          "p_garch": 0.19161676646706588
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 268.6828734877367,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.5540443522654754,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 35.40442819510696,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5212256555561314,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6594550453240648,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_amd",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.05662248367495297,
+        "beta": 0.819836719952927,
+        "persistence": 0.8764592036278799
+      },
+      "survives_all_nulls": [
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.5662339248526054,
+          "p_garch": 0.8702594810379242
+        },
+        "Excess kurtosis": {
+          "real": 3.545377944414101,
+          "p_garch": 0.9900199600798403
+        },
+        "ACF |r| lag 1": {
+          "real": 0.052629217180149894,
+          "p_garch": 0.7904191616766467
+        },
+        "ACF |r| lag 22": {
+          "real": 0.020692628118566307,
+          "p_garch": 0.5828343313373253
+        },
+        "ACF |r| lag 66": {
+          "real": 0.05708681260535585,
+          "p_garch": 0.031936127744510975
+        },
+        "ACF r lag 1": {
+          "real": -0.023509022977698097,
+          "p_garch": 0.4870259481037924
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 80.67823436737835,
+          "p_garch": 0.21157684630738524
+        },
+        "Same-band rate": {
+          "real": 0.597233523189585,
+          "p_garch": 0.01996007984031936
+        },
+        "Lift over independence": {
+          "real": 39.723762795104214,
+          "p_garch": 0.015968063872255488
+        },
+        "Cramer's V": {
+          "real": 0.5462825327322504,
+          "p_garch": 0.007984031936127744
+        },
+        "Regression R2": {
+          "real": 0.6525282468376169,
+          "p_garch": 0.5668662674650699
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_amzn",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.2353573174151079,
+        "beta": 1e-08,
+        "persistence": 0.2353573274151079
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.406220131800496,
+          "p_garch": 0.7664670658682635
+        },
+        "Excess kurtosis": {
+          "real": 52.294838689428516,
+          "p_garch": 0.29141716566866266
+        },
+        "ACF |r| lag 1": {
+          "real": 0.10305502458004054,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 22": {
+          "real": 0.03144239704809522,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 66": {
+          "real": 0.05799642726222879,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF r lag 1": {
+          "real": 0.0012426657808158417,
+          "p_garch": 0.8782435129740519
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 1187.3463368944451,
+          "p_garch": 0.9860279441117764
+        },
+        "Same-band rate": {
+          "real": 0.6071713465220165,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 40.71712889342,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5528888599450633,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6459146735478271,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_avgo",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.953163794556152,
+          "p_garch": 0.9860279441117764
+        },
+        "Excess kurtosis": {
+          "real": 816.9723357799436,
+          "p_garch": 0.9700598802395209
+        },
+        "ACF |r| lag 1": {
+          "real": 0.02218981278371096,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF |r| lag 22": {
+          "real": 0.007704626481881373,
+          "p_garch": 0.06786427145708583
+        },
+        "ACF |r| lag 66": {
+          "real": -0.0010648059068619033,
+          "p_garch": 0.9700598802395209
+        },
+        "ACF r lag 1": {
+          "real": 0.0024198524283774955,
+          "p_garch": 0.42714570858283435
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 36.60913765171399,
+          "p_garch": 0.4351297405189621
+        },
+        "Same-band rate": {
+          "real": 0.601939709463431,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 40.193972321283965,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5436820634861277,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6082953720702127,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_cost",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.40192041900339703,
+          "p_garch": 0.9740518962075848
+        },
+        "Excess kurtosis": {
+          "real": 597.869389302137,
+          "p_garch": 0.9940119760479041
+        },
+        "ACF |r| lag 1": {
+          "real": 0.016264194501616615,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF |r| lag 22": {
+          "real": 0.006648964629889102,
+          "p_garch": 0.12375249500998003
+        },
+        "ACF |r| lag 66": {
+          "real": 0.019983201418553163,
+          "p_garch": 0.01996007984031936
+        },
+        "ACF r lag 1": {
+          "real": 0.005153960134969186,
+          "p_garch": 0.2994011976047904
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 89.84603316135941,
+          "p_garch": 0.04790419161676647
+        },
+        "Same-band rate": {
+          "real": 0.5908976404400034,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 39.08976312737309,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5405601664659874,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6337192484757448,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_gld",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.3947539879611804,
+          "p_garch": 0.9660678642714571
+        },
+        "Excess kurtosis": {
+          "real": 802.1813156576054,
+          "p_garch": 0.998003992015968
+        },
+        "ACF |r| lag 1": {
+          "real": 0.018955162155179225,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF |r| lag 22": {
+          "real": 0.020916133473186257,
+          "p_garch": 0.043912175648702596
+        },
+        "ACF |r| lag 66": {
+          "real": 0.011357488159326407,
+          "p_garch": 0.027944111776447105
+        },
+        "ACF r lag 1": {
+          "real": -0.00427940393559152,
+          "p_garch": 0.3592814371257485
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 232.41318322318494,
+          "p_garch": 0.007984031936127744
+        },
+        "Same-band rate": {
+          "real": 0.6052145436224704,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 40.521441635230296,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5711676867401297,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.7038017955847083,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_goog",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.46985924071080043,
+          "p_garch": 0.9700598802395209
+        },
+        "Excess kurtosis": {
+          "real": 398.8843666655655,
+          "p_garch": 0.8502994011976048
+        },
+        "ACF |r| lag 1": {
+          "real": 0.0025966077470658106,
+          "p_garch": 0.42714570858283435
+        },
+        "ACF |r| lag 22": {
+          "real": 0.004789506335071064,
+          "p_garch": 0.3193612774451098
+        },
+        "ACF |r| lag 66": {
+          "real": 0.02662699517762847,
+          "p_garch": 0.011976047904191617
+        },
+        "ACF r lag 1": {
+          "real": 0.006998183809028742,
+          "p_garch": 0.19161676646706588
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 80.74321394688663,
+          "p_garch": 0.06387225548902195
+        },
+        "Same-band rate": {
+          "real": 0.6053765156349713,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 40.53765232709249,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5513904279569292,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.584816185040055,
+          "p_garch": 0.007984031936127744
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_hpe",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.16191400813471524,
+        "beta": 0.6493798051104259,
+        "persistence": 0.8112938132451412
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.4019738297958675,
+          "p_garch": 0.8502994011976048
+        },
+        "Excess kurtosis": {
+          "real": 6.612734563943864,
+          "p_garch": 0.8383233532934131
+        },
+        "ACF |r| lag 1": {
+          "real": 0.19118191749027252,
+          "p_garch": 0.6706586826347305
+        },
+        "ACF |r| lag 22": {
+          "real": 0.11602928534489713,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 66": {
+          "real": 0.0313166871495149,
+          "p_garch": 0.2554890219560878
+        },
+        "ACF r lag 1": {
+          "real": 0.05542488929751242,
+          "p_garch": 0.16367265469061876
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 214.14725093994065,
+          "p_garch": 0.3592814371257485
+        },
+        "Same-band rate": {
+          "real": 0.5516680227827502,
+          "p_garch": 0.9620758483033932
+        },
+        "Lift over independence": {
+          "real": 35.16688172527096,
+          "p_garch": 0.9461077844311377
+        },
+        "Cramer's V": {
+          "real": 0.4977169685109644,
+          "p_garch": 0.9620758483033932
+        },
+        "Regression R2": {
+          "real": 0.6726972881658984,
+          "p_garch": 0.4111776447105788
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_iwm",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.061457231457745065,
+        "beta": 1e-08,
+        "persistence": 0.06145724145774507
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Ljung-Box Q(22) on |r|",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.25396836952921065,
+          "p_garch": 0.9221556886227545
+        },
+        "Excess kurtosis": {
+          "real": 73.54822103233504,
+          "p_garch": 0.7504990019960079
+        },
+        "ACF |r| lag 1": {
+          "real": 0.05720246815521763,
+          "p_garch": 0.1437125748502994
+        },
+        "ACF |r| lag 22": {
+          "real": 0.030065788733067554,
+          "p_garch": 0.015968063872255488
+        },
+        "ACF |r| lag 66": {
+          "real": 0.01860404611963302,
+          "p_garch": 0.015968063872255488
+        },
+        "ACF r lag 1": {
+          "real": -0.013321518998046827,
+          "p_garch": 0.34331337325349304
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 725.1988684448157,
+          "p_garch": 0.015968063872255488
+        },
+        "Same-band rate": {
+          "real": 0.5468133344529348,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 34.68133182356835,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5282718006066076,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6608499913085479,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_jpm",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.44189047035816326,
+          "p_garch": 0.9860279441117764
+        },
+        "Excess kurtosis": {
+          "real": 647.7268287660567,
+          "p_garch": 0.9740518962075848
+        },
+        "ACF |r| lag 1": {
+          "real": 0.025204888910052535,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF |r| lag 22": {
+          "real": 0.011065371080924378,
+          "p_garch": 0.031936127744510975
+        },
+        "ACF |r| lag 66": {
+          "real": 0.0030131134418094367,
+          "p_garch": 0.33532934131736525
+        },
+        "ACF r lag 1": {
+          "real": 0.0028195483709469804,
+          "p_garch": 0.49101796407185627
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 59.63814331439979,
+          "p_garch": 0.20359281437125748
+        },
+        "Same-band rate": {
+          "real": 0.5890634971282706,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 38.90634729477509,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5343288837384078,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6264939417389872,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_lly",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.8028140412858026,
+          "p_garch": 0.9660678642714571
+        },
+        "Excess kurtosis": {
+          "real": 922.3553665397324,
+          "p_garch": 0.9660678642714571
+        },
+        "ACF |r| lag 1": {
+          "real": 0.007081674561037148,
+          "p_garch": 0.06387225548902195
+        },
+        "ACF |r| lag 22": {
+          "real": -0.0007507044481594353,
+          "p_garch": 0.9540918163672655
+        },
+        "ACF |r| lag 66": {
+          "real": 0.010823909408201984,
+          "p_garch": 0.01996007984031936
+        },
+        "ACF r lag 1": {
+          "real": 0.0035068248227389815,
+          "p_garch": 0.3153692614770459
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 10.284893030882124,
+          "p_garch": 0.5429141716566867
+        },
+        "Same-band rate": {
+          "real": 0.5433705600806114,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 34.337057206727536,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.4924588759369409,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.577206600023941,
+          "p_garch": 0.01996007984031936
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_meta",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66",
+        "Ljung-Box Q(22) on |r|",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.5418791409775716,
+          "p_garch": 0.9820359281437125
+        },
+        "Excess kurtosis": {
+          "real": 132.86388735477772,
+          "p_garch": 0.93812375249501
+        },
+        "ACF |r| lag 1": {
+          "real": 0.01810349330030003,
+          "p_garch": 0.023952095808383235
+        },
+        "ACF |r| lag 22": {
+          "real": 0.014563206457459668,
+          "p_garch": 0.05189620758483034
+        },
+        "ACF |r| lag 66": {
+          "real": 0.0843214782015369,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF r lag 1": {
+          "real": -0.006748203799598082,
+          "p_garch": 0.2554890219560878
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 642.4218412354119,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.6510449904275686,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 45.10449917002275,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5893117497830445,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6338763563631418,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_msft",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.02,
+        "beta": 0.97,
+        "persistence": 0.99
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "Ljung-Box Q(22) on |r|",
+        "Same-band rate",
+        "Lift over independence",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.3577877510384072,
+          "p_garch": 0.6067864271457086
+        },
+        "Excess kurtosis": {
+          "real": 213.43337697144057,
+          "p_garch": 0.9860279441117764
+        },
+        "ACF |r| lag 1": {
+          "real": 0.04343796263176419,
+          "p_garch": 0.007984031936127744
+        },
+        "ACF |r| lag 22": {
+          "real": 0.030045053979902637,
+          "p_garch": 0.007984031936127744
+        },
+        "ACF |r| lag 66": {
+          "real": 0.04029028766226944,
+          "p_garch": 0.5508982035928144
+        },
+        "ACF r lag 1": {
+          "real": 0.006122296120721252,
+          "p_garch": 0.6946107784431138
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 660.9418872819958,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.6271936821952776,
+          "p_garch": 0.01996007984031936
+        },
+        "Lift over independence": {
+          "real": 42.719366278722894,
+          "p_garch": 0.01996007984031936
+        },
+        "Cramer's V": {
+          "real": 0.5767947987553813,
+          "p_garch": 0.11177644710578842
+        },
+        "Regression R2": {
+          "real": 0.6898181485103011,
+          "p_garch": 0.007984031936127744
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_mu",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.06427088096660051,
+        "beta": 0.9225199307339318,
+        "persistence": 0.9867908117005323
+      },
+      "survives_all_nulls": [],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.5622841722747757,
+          "p_garch": 0.6986027944111777
+        },
+        "Excess kurtosis": {
+          "real": 3.4381701939206346,
+          "p_garch": 0.8143712574850299
+        },
+        "ACF |r| lag 1": {
+          "real": 0.16898521973192435,
+          "p_garch": 0.5828343313373253
+        },
+        "ACF |r| lag 22": {
+          "real": 0.12488874594394057,
+          "p_garch": 0.5229540918163673
+        },
+        "ACF |r| lag 66": {
+          "real": 0.04845777378493862,
+          "p_garch": 0.6826347305389222
+        },
+        "ACF r lag 1": {
+          "real": -0.006958382840920686,
+          "p_garch": 0.7904191616766467
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 531.3642427481742,
+          "p_garch": 0.5708582834331337
+        },
+        "Same-band rate": {
+          "real": 0.6427990235964198,
+          "p_garch": 0.590818363273453
+        },
+        "Lift over independence": {
+          "real": 44.2803128357877,
+          "p_garch": 0.5668662674650699
+        },
+        "Cramer's V": {
+          "real": 0.6054408296248501,
+          "p_garch": 0.626746506986028
+        },
+        "Regression R2": {
+          "real": 0.851947796696012,
+          "p_garch": 0.4870259481037924
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_mxl",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.19458554414852422,
+        "beta": 0.6990118515677024,
+        "persistence": 0.8935973957162267
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.7971607104647059,
+          "p_garch": 0.5948103792415169
+        },
+        "Excess kurtosis": {
+          "real": 21.53193911125299,
+          "p_garch": 0.47904191616766467
+        },
+        "ACF |r| lag 1": {
+          "real": 0.17469293865112803,
+          "p_garch": 0.4590818363273453
+        },
+        "ACF |r| lag 22": {
+          "real": 0.07474246716403193,
+          "p_garch": 0.0998003992015968
+        },
+        "ACF |r| lag 66": {
+          "real": 0.07351659847166699,
+          "p_garch": 0.023952095808383235
+        },
+        "ACF r lag 1": {
+          "real": 0.0038029776722450516,
+          "p_garch": 0.9261477045908184
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 267.43165483828363,
+          "p_garch": 0.9221556886227545
+        },
+        "Same-band rate": {
+          "real": 0.6582587469487388,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 45.826285171019585,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.6068631421454737,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6979291495634298,
+          "p_garch": 0.9700598802395209
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_nok",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.10662101195336066,
+        "beta": 0.8164399371117002,
+        "persistence": 0.9230609490650608
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.3862296881285836,
+          "p_garch": 0.7984031936127745
+        },
+        "Excess kurtosis": {
+          "real": 7.20721663328009,
+          "p_garch": 0.8303393213572854
+        },
+        "ACF |r| lag 1": {
+          "real": 0.1548010789531562,
+          "p_garch": 0.810379241516966
+        },
+        "ACF |r| lag 22": {
+          "real": 0.15774448615409506,
+          "p_garch": 0.011976047904191617
+        },
+        "ACF |r| lag 66": {
+          "real": 0.09746971174070648,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF r lag 1": {
+          "real": -0.0062957253111491085,
+          "p_garch": 0.8502994011976048
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 525.5789468463862,
+          "p_garch": 0.1437125748502994
+        },
+        "Same-band rate": {
+          "real": 0.6004882017900732,
+          "p_garch": 0.4231536926147705
+        },
+        "Lift over independence": {
+          "real": 40.04923065515303,
+          "p_garch": 0.40718562874251496
+        },
+        "Cramer's V": {
+          "real": 0.5480439544164812,
+          "p_garch": 0.5149700598802395
+        },
+        "Regression R2": {
+          "real": 0.6848328818752256,
+          "p_garch": 0.6347305389221557
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_nvda",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 1.0227740625975406,
+          "p_garch": 0.9700598802395209
+        },
+        "Excess kurtosis": {
+          "real": 811.8753212403522,
+          "p_garch": 0.9580838323353293
+        },
+        "ACF |r| lag 1": {
+          "real": 0.011600894871004797,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF |r| lag 22": {
+          "real": 0.01446615441075767,
+          "p_garch": 0.031936127744510975
+        },
+        "ACF |r| lag 66": {
+          "real": 0.008706338994946928,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF r lag 1": {
+          "real": -0.014049309308149962,
+          "p_garch": 0.003992015968063872
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 74.5002699548191,
+          "p_garch": 0.18363273453093812
+        },
+        "Same-band rate": {
+          "real": 0.6447032546266752,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 44.47032622626288,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5924485783501726,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6687874556885961,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_oklo",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.08,
+        "beta": 0.9,
+        "persistence": 0.98
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Ljung-Box Q(22) on |r|",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.8799683613121877,
+          "p_garch": 0.42714570858283435
+        },
+        "Excess kurtosis": {
+          "real": 34.386721758647425,
+          "p_garch": 0.4431137724550898
+        },
+        "ACF |r| lag 1": {
+          "real": 0.4188936295025146,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 22": {
+          "real": 0.32504255614680627,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 66": {
+          "real": 0.25863038938247523,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF r lag 1": {
+          "real": -0.06412665753140334,
+          "p_garch": 0.20758483033932135
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 3240.6309511379322,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.7713588283157038,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 57.13629330771609,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.7333337429141403,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.9674425442004798,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_qbts",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.15,
+        "beta": 0.8,
+        "persistence": 0.9500000000000001
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 1.2513625438774947,
+          "p_garch": 0.6586826347305389
+        },
+        "Excess kurtosis": {
+          "real": 10.516978658245424,
+          "p_garch": 0.7784431137724551
+        },
+        "ACF |r| lag 1": {
+          "real": 0.2949278079261188,
+          "p_garch": 0.19560878243512975
+        },
+        "ACF |r| lag 22": {
+          "real": 0.15218836191479965,
+          "p_garch": 0.07984031936127745
+        },
+        "ACF |r| lag 66": {
+          "real": 0.08886760472393045,
+          "p_garch": 0.015968063872255488
+        },
+        "ACF r lag 1": {
+          "real": 0.03282857959453049,
+          "p_garch": 0.4550898203592814
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 1311.3238596267845,
+          "p_garch": 0.11177644710578842
+        },
+        "Same-band rate": {
+          "real": 0.6598860862489829,
+          "p_garch": 0.031936127744510975
+        },
+        "Lift over independence": {
+          "real": 45.98882048355414,
+          "p_garch": 0.031936127744510975
+        },
+        "Cramer's V": {
+          "real": 0.6381711401369938,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.9619217239049568,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_qqq",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.3594642806801048,
+          "p_garch": 0.9740518962075848
+        },
+        "Excess kurtosis": {
+          "real": 480.1537376189947,
+          "p_garch": 0.7864271457085829
+        },
+        "ACF |r| lag 1": {
+          "real": 0.03533763993083729,
+          "p_garch": 0.023952095808383235
+        },
+        "ACF |r| lag 22": {
+          "real": 0.03599294637968159,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF |r| lag 66": {
+          "real": 0.025689934277938697,
+          "p_garch": 0.015968063872255488
+        },
+        "ACF r lag 1": {
+          "real": -0.012893047936543549,
+          "p_garch": 0.023952095808383235
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 626.088133027527,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.6616844403392392,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 46.168443822394565,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.6220480409410224,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.7257491832238864,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_rgti",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.16248644474182825,
+        "beta": 0.8175245731523013,
+        "persistence": 0.9800110178941296
+      },
+      "survives_all_nulls": [],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 1.266781426968832,
+          "p_garch": 0.4031936127744511
+        },
+        "Excess kurtosis": {
+          "real": 7.352556988002238,
+          "p_garch": 0.8063872255489022
+        },
+        "ACF |r| lag 1": {
+          "real": 0.2282368574149882,
+          "p_garch": 0.7385229540918163
+        },
+        "ACF |r| lag 22": {
+          "real": 0.09135369738591374,
+          "p_garch": 0.9900199600798403
+        },
+        "ACF |r| lag 66": {
+          "real": -0.014088478183378723,
+          "p_garch": 0.7584830339321357
+        },
+        "ACF r lag 1": {
+          "real": 0.008945275112110724,
+          "p_garch": 0.8702594810379242
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 893.7817922429605,
+          "p_garch": 0.9500998003992016
+        },
+        "Same-band rate": {
+          "real": 0.5850284784377543,
+          "p_garch": 0.20758483033932135
+        },
+        "Lift over independence": {
+          "real": 38.502927290771375,
+          "p_garch": 0.20359281437125748
+        },
+        "Cramer's V": {
+          "real": 0.5427964350642032,
+          "p_garch": 0.17564870259481039
+        },
+        "Regression R2": {
+          "real": 0.8490077126594535,
+          "p_garch": 0.626746506986028
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_smci",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.017855889855016963,
+        "beta": 0.9680867388868952,
+        "persistence": 0.9859426287419122
+      },
+      "survives_all_nulls": [],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.8849491771627757,
+          "p_garch": 0.8223552894211577
+        },
+        "Excess kurtosis": {
+          "real": 9.207754457119567,
+          "p_garch": 0.4311377245508982
+        },
+        "ACF |r| lag 1": {
+          "real": 0.14764047537577332,
+          "p_garch": 0.01996007984031936
+        },
+        "ACF |r| lag 22": {
+          "real": 0.06583258247031323,
+          "p_garch": 0.2155688622754491
+        },
+        "ACF |r| lag 66": {
+          "real": 0.05137246098540688,
+          "p_garch": 0.19161676646706588
+        },
+        "ACF r lag 1": {
+          "real": 0.0009504774921389905,
+          "p_garch": 0.9101796407185628
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 225.10967743070674,
+          "p_garch": 0.043912175648702596
+        },
+        "Same-band rate": {
+          "real": 0.6200162733930025,
+          "p_garch": 0.1996007984031936
+        },
+        "Lift over independence": {
+          "real": 42.00203781544596,
+          "p_garch": 0.19560878243512975
+        },
+        "Cramer's V": {
+          "real": 0.5607126590052073,
+          "p_garch": 0.29141716566866266
+        },
+        "Regression R2": {
+          "real": 0.71847434264339,
+          "p_garch": 0.25948103792415167
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_spce",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.24632778842440725,
+        "beta": 0.5059363722976186,
+        "persistence": 0.7522641607220258
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.9487511579792752,
+          "p_garch": 0.7784431137724551
+        },
+        "Excess kurtosis": {
+          "real": 7.418035049950587,
+          "p_garch": 0.35129740518962077
+        },
+        "ACF |r| lag 1": {
+          "real": 0.2283005382112788,
+          "p_garch": 0.93812375249501
+        },
+        "ACF |r| lag 22": {
+          "real": 0.007189285324736288,
+          "p_garch": 0.7425149700598802
+        },
+        "ACF |r| lag 66": {
+          "real": -0.0677243384851082,
+          "p_garch": 0.011976047904191617
+        },
+        "ACF r lag 1": {
+          "real": 0.002031822284407903,
+          "p_garch": 0.9620758483033932
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 287.9563307697718,
+          "p_garch": 0.3313373253493014
+        },
+        "Same-band rate": {
+          "real": 0.5858421480878763,
+          "p_garch": 0.07584830339321358
+        },
+        "Lift over independence": {
+          "real": 38.58356599165409,
+          "p_garch": 0.07584830339321358
+        },
+        "Cramer's V": {
+          "real": 0.5327727608148864,
+          "p_garch": 0.0718562874251497
+        },
+        "Regression R2": {
+          "real": 0.707213819989057,
+          "p_garch": 0.06786427145708583
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_spy",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.30144950244583446,
+          "p_garch": 0.9660678642714571
+        },
+        "Excess kurtosis": {
+          "real": 617.043539876584,
+          "p_garch": 0.9540918163672655
+        },
+        "ACF |r| lag 1": {
+          "real": 0.03386256474119019,
+          "p_garch": 0.023952095808383235
+        },
+        "ACF |r| lag 22": {
+          "real": 0.025407282531713985,
+          "p_garch": 0.04790419161676647
+        },
+        "ACF |r| lag 66": {
+          "real": 0.014460532116376787,
+          "p_garch": 0.01996007984031936
+        },
+        "ACF r lag 1": {
+          "real": -0.00845790822615611,
+          "p_garch": 0.11177644710578842
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 384.37071343130947,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.6407338987320514,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 44.07339107187154,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.6081529499849184,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.7083949237358613,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_tlt",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.2416641388401743,
+          "p_garch": 0.9900199600798403
+        },
+        "Excess kurtosis": {
+          "real": 449.017078341136,
+          "p_garch": 0.9181636726546906
+        },
+        "ACF |r| lag 1": {
+          "real": 0.022905716021073674,
+          "p_garch": 0.03592814371257485
+        },
+        "ACF |r| lag 22": {
+          "real": 0.025857059035877164,
+          "p_garch": 0.04790419161676647
+        },
+        "ACF |r| lag 66": {
+          "real": 0.024334004055273768,
+          "p_garch": 0.01996007984031936
+        },
+        "ACF r lag 1": {
+          "real": -0.02023650362003775,
+          "p_garch": 0.003992015968063872
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 310.3292606101406,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.6961961541691158,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 49.619616615577975,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.6526822040302621,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6980929953975014,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_tsla",
+      "n_obs": 25096,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.020250841649874063,
+        "beta": 0.9642569458967304,
+        "persistence": 0.9845077875466044
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "Ljung-Box Q(22) on |r|",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.605130454968108,
+          "p_garch": 0.9181636726546906
+        },
+        "Excess kurtosis": {
+          "real": 4.604215044803641,
+          "p_garch": 0.2315369261477046
+        },
+        "ACF |r| lag 1": {
+          "real": 0.023060433730774512,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 22": {
+          "real": 0.06834090477952211,
+          "p_garch": 0.007984031936127744
+        },
+        "ACF |r| lag 66": {
+          "real": 0.002582095548023165,
+          "p_garch": 0.07584830339321358
+        },
+        "ACF r lag 1": {
+          "real": -0.02296636788839978,
+          "p_garch": 0.003992015968063872
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 1601.7638732011085,
+          "p_garch": 0.04790419161676647
+        },
+        "Same-band rate": {
+          "real": 0.5885848755583918,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 38.858470979456634,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5481096482042472,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6854003428318302,
+          "p_garch": 0.8982035928143712
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_uec",
+      "n_obs": 1253,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.02077444335786546,
+        "beta": 0.974457327735746,
+        "persistence": 0.9952317710936115
+      },
+      "survives_all_nulls": [],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.7404098009639272,
+          "p_garch": 0.7225548902195609
+        },
+        "Excess kurtosis": {
+          "real": 1.558688926266412,
+          "p_garch": 0.9301397205588823
+        },
+        "ACF |r| lag 1": {
+          "real": 0.04597923669903561,
+          "p_garch": 0.782435129740519
+        },
+        "ACF |r| lag 22": {
+          "real": 0.0843273024971457,
+          "p_garch": 0.19161676646706588
+        },
+        "ACF |r| lag 66": {
+          "real": 0.05966703040028529,
+          "p_garch": 0.2634730538922156
+        },
+        "ACF r lag 1": {
+          "real": 0.00092844843912443,
+          "p_garch": 0.9500998003992016
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 121.01424644219803,
+          "p_garch": 0.35528942115768464
+        },
+        "Same-band rate": {
+          "real": 0.5907241659886087,
+          "p_garch": 0.3033932135728543
+        },
+        "Lift over independence": {
+          "real": 39.07256225168676,
+          "p_garch": 0.3033932135728543
+        },
+        "Cramer's V": {
+          "real": 0.5461135441731768,
+          "p_garch": 0.36327345309381237
+        },
+        "Regression R2": {
+          "real": 0.7623818458606142,
+          "p_garch": 0.3992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_unh",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.02,
+        "beta": 0.97,
+        "persistence": 0.99
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.33743894215925635,
+          "p_garch": 0.7584830339321357
+        },
+        "Excess kurtosis": {
+          "real": 35.82437994256994,
+          "p_garch": 0.31137724550898205
+        },
+        "ACF |r| lag 1": {
+          "real": 0.11421060520356068,
+          "p_garch": 0.20359281437125748
+        },
+        "ACF |r| lag 22": {
+          "real": 0.03108517053810282,
+          "p_garch": 0.015968063872255488
+        },
+        "ACF |r| lag 66": {
+          "real": 0.034613790180055636,
+          "p_garch": 0.7105788423153693
+        },
+        "ACF r lag 1": {
+          "real": 0.04550187686160731,
+          "p_garch": 0.003992015968063872
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 2202.9810670867473,
+          "p_garch": 0.5109780439121756
+        },
+        "Same-band rate": {
+          "real": 0.6270467713493996,
+          "p_garch": 0.20758483033932135
+        },
+        "Lift over independence": {
+          "real": 42.70467762850847,
+          "p_garch": 0.20758483033932135
+        },
+        "Cramer's V": {
+          "real": 0.570250647997366,
+          "p_garch": 0.4870259481037924
+        },
+        "Regression R2": {
+          "real": 0.7051379562844351,
+          "p_garch": 0.1277445109780439
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_v",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "Ljung-Box Q(22) on |r|",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.36686834068389695,
+          "p_garch": 0.9421157684630739
+        },
+        "Excess kurtosis": {
+          "real": 553.9007670972946,
+          "p_garch": 0.8582834331337326
+        },
+        "ACF |r| lag 1": {
+          "real": 0.019362388181160137,
+          "p_garch": 0.031936127744510975
+        },
+        "ACF |r| lag 22": {
+          "real": 0.02257171957313015,
+          "p_garch": 0.043912175648702596
+        },
+        "ACF |r| lag 66": {
+          "real": 0.031095584211436687,
+          "p_garch": 0.01996007984031936
+        },
+        "ACF r lag 1": {
+          "real": -0.013326435550866308,
+          "p_garch": 0.011976047904191617
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 312.8222517022655,
+          "p_garch": 0.003992015968063872
+        },
+        "Same-band rate": {
+          "real": 0.6197833571248635,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 41.97833409076123,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5735352416276961,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.694379908267793,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/stock_xom",
+      "n_obs": 23842,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 1e-08,
+        "beta": 1e-08,
+        "persistence": 2e-08
+      },
+      "survives_all_nulls": [
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.5752146402363046,
+          "p_garch": 0.9900199600798403
+        },
+        "Excess kurtosis": {
+          "real": 821.0897736269613,
+          "p_garch": 0.9740518962075848
+        },
+        "ACF |r| lag 1": {
+          "real": 0.006749170270137827,
+          "p_garch": 0.043912175648702596
+        },
+        "ACF |r| lag 22": {
+          "real": 0.008100455155039661,
+          "p_garch": 0.06387225548902195
+        },
+        "ACF |r| lag 66": {
+          "real": 0.0020809036101047127,
+          "p_garch": 0.3592814371257485
+        },
+        "ACF r lag 1": {
+          "real": -0.00015818136934635414,
+          "p_garch": 0.9341317365269461
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 35.05543998637462,
+          "p_garch": 0.4351297405189621
+        },
+        "Same-band rate": {
+          "real": 0.5974892938114031,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 39.74892458647472,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5593612437904474,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.6556059235156235,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    },
+    {
+      "dataset": "bronze/vix_daily",
+      "n_obs": 873391,
+      "n_sim": 500,
+      "garch": {
+        "alpha": 0.14454085002347372,
+        "beta": 0.7280428524171002,
+        "persistence": 0.8725837024405739
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 22",
+        "ACF |r| lag 66",
+        "ACF r lag 1",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V",
+        "Regression R2"
+      ],
+      "statistics": {
+        "Ann. volatility": {
+          "real": 1.0828253465749398,
+          "p_garch": 0.9860279441117764
+        },
+        "Excess kurtosis": {
+          "real": 6.739290110509492,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 1": {
+          "real": 0.2011989353015833,
+          "p_garch": 0.17564870259481039
+        },
+        "ACF |r| lag 22": {
+          "real": 0.04082956040031322,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF |r| lag 66": {
+          "real": 0.028918425834312478,
+          "p_garch": 0.003992015968063872
+        },
+        "ACF r lag 1": {
+          "real": -0.08376258439420983,
+          "p_garch": 0.003992015968063872
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 162600.11637218168,
+          "p_garch": 0.14770459081836326
+        },
+        "Same-band rate": {
+          "real": 0.6019783206830577,
+          "p_garch": 0.003992015968063872
+        },
+        "Lift over independence": {
+          "real": 40.19783189457055,
+          "p_garch": 0.003992015968063872
+        },
+        "Cramer's V": {
+          "real": 0.5535696473025067,
+          "p_garch": 0.003992015968063872
+        },
+        "Regression R2": {
+          "real": 0.7298430685661608,
+          "p_garch": 0.003992015968063872
+        }
+      }
+    }
+  ]
+}

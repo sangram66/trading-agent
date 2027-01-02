@@ -1,0 +1,1584 @@
+{
+  "run_at": "2027-01-02T09:53:33.391251+00:00",
+  "n_sim": 300,
+  "period": "5y",
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "n_obs": 1253,
+      "ann_return": 0.1289641747598111,
+      "ann_vol": 0.27838370663651085,
+      "sharpe": 0.4632604986763872,
+      "excess_kurtosis": 5.867347191526733,
+      "acf_abs_lag1": 0.20557170905092412,
+      "acf_signed_lag1": 0.024839373992866235,
+      "same_band_rate": 0.5589910496338486,
+      "current_vol_20d": 0.20588211734603168,
+      "current_vol_60d": 0.2170126666767926,
+      "vol_ratio": 0.95,
+      "garch": {
+        "alpha": 0.063,
+        "beta": 0.9035,
+        "persistence": 0.96642,
+        "half_life": 20.3
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.278384,
+          "p_garch": 0.897,
+          "p_shuffle": 0.6645
+        },
+        "Excess kurtosis": {
+          "real": 5.867347,
+          "p_garch": 0.3322,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.205572,
+          "p_garch": 0.1063,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.123261,
+          "p_garch": 0.1063,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 66": {
+          "real": 0.031457,
+          "p_garch": 0.3987,
+          "p_shuffle": 0.2857
+        },
+        "ACF r lag 1": {
+          "real": 0.024839,
+          "p_garch": 0.4585,
+          "p_shuffle": 0.3123
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 277.866554,
+          "p_garch": 0.4651,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.558991,
+          "p_garch": 0.485,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 35.899515,
+          "p_garch": 0.485,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.523033,
+          "p_garch": 0.6445,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.754542,
+          "p_garch": 0.8771,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 337.3299865722656,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "MSFT",
+      "n_obs": 1253,
+      "ann_return": 0.07103173185989534,
+      "ann_vol": 0.2853937351786951,
+      "sharpe": 0.24889029822403033,
+      "excess_kurtosis": 5.800816053673309,
+      "acf_abs_lag1": 0.10280980853087586,
+      "acf_signed_lag1": 0.016659645186481668,
+      "same_band_rate": 0.6305939788445891,
+      "current_vol_20d": 0.37248574725994443,
+      "current_vol_60d": 0.32667230245883394,
+      "vol_ratio": 1.14,
+      "garch": {
+        "alpha": 0.0314,
+        "beta": 0.9566,
+        "persistence": 0.98795,
+        "half_life": 57.2
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.285394,
+          "p_garch": 0.8306,
+          "p_shuffle": 0.9169
+        },
+        "Excess kurtosis": {
+          "real": 5.800816,
+          "p_garch": 0.9502,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.10281,
+          "p_garch": 0.505,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.075279,
+          "p_garch": 0.5847,
+          "p_shuffle": 0.0133
+        },
+        "ACF |r| lag 66": {
+          "real": 0.078101,
+          "p_garch": 0.2126,
+          "p_shuffle": 0.0133
+        },
+        "ACF r lag 1": {
+          "real": 0.01666,
+          "p_garch": 0.6512,
+          "p_shuffle": 0.505
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 160.665798,
+          "p_garch": 0.7375,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.630594,
+          "p_garch": 0.392,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 43.059808,
+          "p_garch": 0.3854,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.58129,
+          "p_garch": 0.4983,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.747581,
+          "p_garch": 0.9568,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 457.30999755859375,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "NVDA",
+      "n_obs": 1253,
+      "ann_return": 0.3026433469572964,
+      "ann_vol": 0.5341666240961398,
+      "sharpe": 0.5665710534973941,
+      "excess_kurtosis": 6.6367160074946625,
+      "acf_abs_lag1": 0.1334118598027565,
+      "acf_signed_lag1": -0.06378520710139496,
+      "same_band_rate": 0.6493083807973963,
+      "current_vol_20d": 0.6795206425948026,
+      "current_vol_60d": 0.8451181257899821,
+      "vol_ratio": 0.8,
+      "garch": {
+        "alpha": 0.0919,
+        "beta": 0.8554,
+        "persistence": 0.94726,
+        "half_life": 12.8
+      },
+      "survives_all_nulls": [
+        "Same-band rate",
+        "Lift over independence"
+      ],
+      "n_survivors": 2,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.534167,
+          "p_garch": 0.7508,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 6.636716,
+          "p_garch": 0.8372,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.133412,
+          "p_garch": 0.9967,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.095402,
+          "p_garch": 0.2126,
+          "p_shuffle": 0.0266
+        },
+        "ACF |r| lag 66": {
+          "real": 0.044137,
+          "p_garch": 0.1661,
+          "p_shuffle": 0.0997
+        },
+        "ACF r lag 1": {
+          "real": -0.063785,
+          "p_garch": 0.1329,
+          "p_shuffle": 0.0199
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 210.577362,
+          "p_garch": 0.9967,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.649308,
+          "p_garch": 0.0266,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 44.931249,
+          "p_garch": 0.0266,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.598883,
+          "p_garch": 0.0532,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.776394,
+          "p_garch": 0.6047,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "2/11 statistics survive every null",
+      "last_close": 134.85000610351562,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "GOOG",
+      "n_obs": 1253,
+      "ann_return": 0.13262283512023593,
+      "ann_vol": 0.3289643793613648,
+      "sharpe": 0.4031525704324078,
+      "excess_kurtosis": 3.9275776837570273,
+      "acf_abs_lag1": 0.024015510138961124,
+      "acf_signed_lag1": 0.013332141976864515,
+      "same_band_rate": 0.611879576891782,
+      "current_vol_20d": 0.2962815851038503,
+      "current_vol_60d": 0.4212767697816983,
+      "vol_ratio": 0.7,
+      "garch": {
+        "alpha": 0.0216,
+        "beta": 0.0,
+        "persistence": 0.02164,
+        "half_life": 0.2
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V"
+      ],
+      "n_survivors": 4,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.328964,
+          "p_garch": 0.9635,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 3.927578,
+          "p_garch": 0.9502,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.024016,
+          "p_garch": 0.9967,
+          "p_shuffle": 0.3322
+        },
+        "ACF |r| lag 22": {
+          "real": 0.031276,
+          "p_garch": 0.2193,
+          "p_shuffle": 0.3189
+        },
+        "ACF |r| lag 66": {
+          "real": 0.082473,
+          "p_garch": 0.0066,
+          "p_shuffle": 0.0199
+        },
+        "ACF r lag 1": {
+          "real": 0.013332,
+          "p_garch": 0.7442,
+          "p_shuffle": 0.6246
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 58.354585,
+          "p_garch": 0.0066,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.61188,
+          "p_garch": 0.0066,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 41.187507,
+          "p_garch": 0.0066,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.555131,
+          "p_garch": 0.0066,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.630611,
+          "p_garch": 0.0399,
+          "p_shuffle": 0.0266
+        }
+      },
+      "verdict": "4/11 statistics survive every null",
+      "last_close": 277.67999267578125,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "AMZN",
+      "n_obs": 1253,
+      "ann_return": 0.09257852415070598,
+      "ann_vol": 0.36796074976153725,
+      "sharpe": 0.2515989115977803,
+      "excess_kurtosis": 5.026901041770728,
+      "acf_abs_lag1": 0.16121144262093812,
+      "acf_signed_lag1": 0.005199683326258945,
+      "same_band_rate": 0.6069975589910497,
+      "current_vol_20d": 0.23519981830412703,
+      "current_vol_60d": 0.35985847213568734,
+      "vol_ratio": 0.65,
+      "garch": {
+        "alpha": 0.2582,
+        "beta": 0.5177,
+        "persistence": 0.77591,
+        "half_life": 2.7
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66"
+      ],
+      "n_survivors": 1,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.367961,
+          "p_garch": 0.7973,
+          "p_shuffle": 0.1462
+        },
+        "Excess kurtosis": {
+          "real": 5.026901,
+          "p_garch": 0.7243,
+          "p_shuffle": 0.1661
+        },
+        "ACF |r| lag 1": {
+          "real": 0.161211,
+          "p_garch": 0.1196,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.041506,
+          "p_garch": 0.206,
+          "p_shuffle": 0.1728
+        },
+        "ACF |r| lag 66": {
+          "real": 0.083321,
+          "p_garch": 0.0133,
+          "p_shuffle": 0.0133
+        },
+        "ACF r lag 1": {
+          "real": 0.0052,
+          "p_garch": 0.9701,
+          "p_shuffle": 0.7973
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 137.654792,
+          "p_garch": 0.5249,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.606998,
+          "p_garch": 0.0332,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 40.700166,
+          "p_garch": 0.0332,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.552178,
+          "p_garch": 0.0465,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.689404,
+          "p_garch": 0.299,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "1/11 statistics survive every null",
+      "last_close": 270.0199890136719,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "META",
+      "n_obs": 1253,
+      "ann_return": 0.14906730343241975,
+      "ann_vol": 0.4612756476983001,
+      "sharpe": 0.3231631762401601,
+      "excess_kurtosis": 21.746961266106094,
+      "acf_abs_lag1": 0.031913671615130264,
+      "acf_signed_lag1": -0.014665304217028321,
+      "same_band_rate": 0.6493083807973963,
+      "current_vol_20d": 0.38404039636879933,
+      "current_vol_60d": 0.4246651571265696,
+      "vol_ratio": 0.9,
+      "garch": {
+        "alpha": 0.0075,
+        "beta": 0.9883,
+        "persistence": 0.99583,
+        "half_life": 165.8
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66",
+        "Same-band rate",
+        "Lift over independence",
+        "Cramer's V"
+      ],
+      "n_survivors": 4,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.461276,
+          "p_garch": 0.7841,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 21.746961,
+          "p_garch": 0.6445,
+          "p_shuffle": 0.4186
+        },
+        "ACF |r| lag 1": {
+          "real": 0.031914,
+          "p_garch": 0.6445,
+          "p_shuffle": 0.1728
+        },
+        "ACF |r| lag 22": {
+          "real": 0.01604,
+          "p_garch": 0.8904,
+          "p_shuffle": 0.5714
+        },
+        "ACF |r| lag 66": {
+          "real": 0.133607,
+          "p_garch": 0.0133,
+          "p_shuffle": 0.0066
+        },
+        "ACF r lag 1": {
+          "real": -0.014665,
+          "p_garch": 0.711,
+          "p_shuffle": 0.6777
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 84.20095,
+          "p_garch": 0.113,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.649308,
+          "p_garch": 0.0133,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 44.930123,
+          "p_garch": 0.0133,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.587125,
+          "p_garch": 0.0399,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.665025,
+          "p_garch": 0.3522,
+          "p_shuffle": 0.0133
+        }
+      },
+      "verdict": "4/11 statistics survive every null",
+      "last_close": 703.1300048828125,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "TSLA",
+      "n_obs": 1253,
+      "ann_return": -0.005060136513718913,
+      "ann_vol": 0.5926709034078121,
+      "sharpe": -0.008537852094009537,
+      "excess_kurtosis": 2.6268416493116966,
+      "acf_abs_lag1": 0.03462306745542646,
+      "acf_signed_lag1": -0.020831766796219894,
+      "same_band_rate": 0.5939788445890968,
+      "current_vol_20d": 0.5159635984300706,
+      "current_vol_60d": 0.5654381221113814,
+      "vol_ratio": 0.91,
+      "garch": {
+        "alpha": 0.0246,
+        "beta": 0.9601,
+        "persistence": 0.98467,
+        "half_life": 44.9
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.592671,
+          "p_garch": 1.0,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 2.626842,
+          "p_garch": 0.9103,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.034623,
+          "p_garch": 0.8837,
+          "p_shuffle": 0.206
+        },
+        "ACF |r| lag 22": {
+          "real": 0.075303,
+          "p_garch": 0.1794,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 66": {
+          "real": 0.012791,
+          "p_garch": 0.9834,
+          "p_shuffle": 0.5648
+        },
+        "ACF r lag 1": {
+          "real": -0.020832,
+          "p_garch": 0.4651,
+          "p_shuffle": 0.5382
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 95.363188,
+          "p_garch": 0.4053,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.593979,
+          "p_garch": 0.2126,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 39.397964,
+          "p_garch": 0.1927,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.551532,
+          "p_garch": 0.1661,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.714329,
+          "p_garch": 0.5714,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 389.989990234375,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "JPM",
+      "n_obs": 1253,
+      "ann_return": 0.15276686672055403,
+      "ann_vol": 0.24501171958577111,
+      "sharpe": 0.6235084059604546,
+      "excess_kurtosis": 4.635648968138546,
+      "acf_abs_lag1": 0.14892813404715852,
+      "acf_signed_lag1": 0.012783388295649817,
+      "same_band_rate": 0.5768917819365338,
+      "current_vol_20d": 0.21982313163192266,
+      "current_vol_60d": 0.23786999346685384,
+      "vol_ratio": 0.92,
+      "garch": {
+        "alpha": 0.0453,
+        "beta": 0.9133,
+        "persistence": 0.95856,
+        "half_life": 16.4
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.245012,
+          "p_garch": 0.8771,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 4.635649,
+          "p_garch": 0.7907,
+          "p_shuffle": 0.5781
+        },
+        "ACF |r| lag 1": {
+          "real": 0.148928,
+          "p_garch": 0.0797,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.07897,
+          "p_garch": 0.1661,
+          "p_shuffle": 0.0199
+        },
+        "ACF |r| lag 66": {
+          "real": 0.020884,
+          "p_garch": 0.3987,
+          "p_shuffle": 0.4186
+        },
+        "ACF r lag 1": {
+          "real": 0.012783,
+          "p_garch": 0.5847,
+          "p_shuffle": 0.6312
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 122.994032,
+          "p_garch": 0.5316,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.576892,
+          "p_garch": 0.6512,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 37.689258,
+          "p_garch": 0.6512,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.522897,
+          "p_garch": 0.8306,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.69652,
+          "p_garch": 0.9767,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 305.2900085449219,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "V",
+      "n_obs": 1253,
+      "ann_return": 0.14308790791401738,
+      "ann_vol": 0.22354884855759818,
+      "sharpe": 0.6400744572708021,
+      "excess_kurtosis": 5.5775153150907855,
+      "acf_abs_lag1": 0.06498175202967688,
+      "acf_signed_lag1": -0.02524037764213555,
+      "same_band_rate": 0.6094385679414158,
+      "current_vol_20d": 0.18876348693841247,
+      "current_vol_60d": 0.23025508793369484,
+      "vol_ratio": 0.82,
+      "garch": {
+        "alpha": 0.0282,
+        "beta": 0.9635,
+        "persistence": 0.99169,
+        "half_life": 83.0
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.223549,
+          "p_garch": 0.8173,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 5.577515,
+          "p_garch": 0.9236,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.064982,
+          "p_garch": 0.9767,
+          "p_shuffle": 0.0266
+        },
+        "ACF |r| lag 22": {
+          "real": 0.071894,
+          "p_garch": 0.6113,
+          "p_shuffle": 0.0266
+        },
+        "ACF |r| lag 66": {
+          "real": 0.091257,
+          "p_garch": 0.0997,
+          "p_shuffle": 0.0066
+        },
+        "ACF r lag 1": {
+          "real": -0.02524,
+          "p_garch": 0.5648,
+          "p_shuffle": 0.3854
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 168.645197,
+          "p_garch": 0.6047,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.609439,
+          "p_garch": 0.6645,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 40.943936,
+          "p_garch": 0.6512,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.560226,
+          "p_garch": 0.7973,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.748804,
+          "p_garch": 0.8704,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 434.239990234375,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "UNH",
+      "n_obs": 1253,
+      "ann_return": -0.05377917397791354,
+      "ann_vol": 0.336730217955283,
+      "sharpe": -0.15970997288118435,
+      "excess_kurtosis": 32.75450721216117,
+      "acf_abs_lag1": 0.13224605515505297,
+      "acf_signed_lag1": 0.05691298719404612,
+      "same_band_rate": 0.628152969894223,
+      "current_vol_20d": 0.2181855990994569,
+      "current_vol_60d": 0.3714743544239511,
+      "vol_ratio": 0.59,
+      "garch": {
+        "alpha": 0.0123,
+        "beta": 0.9847,
+        "persistence": 0.997,
+        "half_life": 230.8
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.33673,
+          "p_garch": 0.5914,
+          "p_shuffle": 0.8904
+        },
+        "Excess kurtosis": {
+          "real": 32.754507,
+          "p_garch": 0.3189,
+          "p_shuffle": 0.2259
+        },
+        "ACF |r| lag 1": {
+          "real": 0.132246,
+          "p_garch": 0.0731,
+          "p_shuffle": 0.0133
+        },
+        "ACF |r| lag 22": {
+          "real": 0.024422,
+          "p_garch": 0.7973,
+          "p_shuffle": 0.3389
+        },
+        "ACF |r| lag 66": {
+          "real": 0.036432,
+          "p_garch": 0.598,
+          "p_shuffle": 0.1794
+        },
+        "ACF r lag 1": {
+          "real": 0.056913,
+          "p_garch": 0.0731,
+          "p_shuffle": 0.0664
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 121.945069,
+          "p_garch": 0.3322,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.628153,
+          "p_garch": 0.3854,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 42.814781,
+          "p_garch": 0.3787,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.569763,
+          "p_garch": 0.4319,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.706119,
+          "p_garch": 0.5382,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 350.1000061035156,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "XOM",
+      "n_obs": 1253,
+      "ann_return": 0.22419857291140038,
+      "ann_vol": 0.26709703324388223,
+      "sharpe": 0.8393899781982532,
+      "excess_kurtosis": 1.5830298165936139,
+      "acf_abs_lag1": 0.05979919411360122,
+      "acf_signed_lag1": 0.024789720773316034,
+      "same_band_rate": 0.5931651749389748,
+      "current_vol_20d": 0.2897193517056155,
+      "current_vol_60d": 0.2829544078240216,
+      "vol_ratio": 1.02,
+      "garch": {
+        "alpha": 0.034,
+        "beta": 0.9574,
+        "persistence": 0.99142,
+        "half_life": 80.4
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.267097,
+          "p_garch": 0.8439,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 1.58303,
+          "p_garch": 0.7575,
+          "p_shuffle": 0.3654
+        },
+        "ACF |r| lag 1": {
+          "real": 0.059799,
+          "p_garch": 0.9103,
+          "p_shuffle": 0.0133
+        },
+        "ACF |r| lag 22": {
+          "real": 0.085375,
+          "p_garch": 0.3787,
+          "p_shuffle": 0.0133
+        },
+        "ACF |r| lag 66": {
+          "real": 0.029444,
+          "p_garch": 0.9302,
+          "p_shuffle": 0.2259
+        },
+        "ACF r lag 1": {
+          "real": 0.02479,
+          "p_garch": 0.4518,
+          "p_shuffle": 0.412
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 144.711809,
+          "p_garch": 0.691,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.593165,
+          "p_garch": 0.5781,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 39.315273,
+          "p_garch": 0.5781,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.553687,
+          "p_garch": 0.6711,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.77908,
+          "p_garch": 0.6711,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 163.72999572753906,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "LLY",
+      "n_obs": 1253,
+      "ann_return": 0.3276246380533048,
+      "ann_vol": 0.3255992616416757,
+      "sharpe": 1.0062204576306994,
+      "excess_kurtosis": 7.5723617496082785,
+      "acf_abs_lag1": 0.12437246030656268,
+      "acf_signed_lag1": 0.017413787723131725,
+      "same_band_rate": 0.5435313262815297,
+      "current_vol_20d": 0.17742073798261077,
+      "current_vol_60d": 0.30007076261536186,
+      "vol_ratio": 0.59,
+      "garch": {
+        "alpha": 0.0678,
+        "beta": 0.8112,
+        "persistence": 0.87893,
+        "half_life": 5.4
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66"
+      ],
+      "n_survivors": 1,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.325599,
+          "p_garch": 0.8638,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 7.572362,
+          "p_garch": 0.8372,
+          "p_shuffle": 0.3389
+        },
+        "ACF |r| lag 1": {
+          "real": 0.124372,
+          "p_garch": 0.3389,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": -0.000353,
+          "p_garch": 0.8904,
+          "p_shuffle": 0.9169
+        },
+        "ACF |r| lag 66": {
+          "real": 0.131168,
+          "p_garch": 0.0066,
+          "p_shuffle": 0.0066
+        },
+        "ACF r lag 1": {
+          "real": 0.017414,
+          "p_garch": 0.5648,
+          "p_shuffle": 0.4917
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 67.297795,
+          "p_garch": 0.7774,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.543531,
+          "p_garch": 0.8771,
+          "p_shuffle": 0.0864
+        },
+        "Lift over independence": {
+          "real": 34.353543,
+          "p_garch": 0.8571,
+          "p_shuffle": 0.0864
+        },
+        "Cramer's V": {
+          "real": 0.492211,
+          "p_garch": 0.8771,
+          "p_shuffle": 0.0664
+        },
+        "Regression R2": {
+          "real": 0.644954,
+          "p_garch": 0.8704,
+          "p_shuffle": 0.0266
+        }
+      },
+      "verdict": "1/11 statistics survive every null",
+      "last_close": 1326.72998046875,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "AVGO",
+      "n_obs": 1253,
+      "ann_return": 0.3715116096230191,
+      "ann_vol": 0.45821618802506336,
+      "sharpe": 0.8107780111921719,
+      "excess_kurtosis": 6.705729582727448,
+      "acf_abs_lag1": 0.14049407421109952,
+      "acf_signed_lag1": 0.01622492626611057,
+      "same_band_rate": 0.6216436126932465,
+      "current_vol_20d": 0.5606248738219934,
+      "current_vol_60d": 0.64308972065043,
+      "vol_ratio": 0.87,
+      "garch": {
+        "alpha": 0.0511,
+        "beta": 0.9215,
+        "persistence": 0.97266,
+        "half_life": 25.0
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.458216,
+          "p_garch": 0.7243,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 6.70573,
+          "p_garch": 0.7575,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.140494,
+          "p_garch": 0.3123,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.072706,
+          "p_garch": 0.5249,
+          "p_shuffle": 0.0266
+        },
+        "ACF |r| lag 66": {
+          "real": 0.018471,
+          "p_garch": 0.7243,
+          "p_shuffle": 0.3987
+        },
+        "ACF r lag 1": {
+          "real": 0.016225,
+          "p_garch": 0.6246,
+          "p_shuffle": 0.6246
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 121.665378,
+          "p_garch": 0.9568,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.621644,
+          "p_garch": 0.2591,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 42.164706,
+          "p_garch": 0.2591,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.569656,
+          "p_garch": 0.4053,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.705394,
+          "p_garch": 0.5249,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 386.8500061035156,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "COST",
+      "n_obs": 1253,
+      "ann_return": 0.14064396167002435,
+      "ann_vol": 0.22867284236824145,
+      "sharpe": 0.6150444460892278,
+      "excess_kurtosis": 8.461538257030575,
+      "acf_abs_lag1": 0.06897708942300802,
+      "acf_signed_lag1": 0.027492587927043566,
+      "same_band_rate": 0.595606183889341,
+      "current_vol_20d": 0.1743812437964243,
+      "current_vol_60d": 0.19639114110563177,
+      "vol_ratio": 0.89,
+      "garch": {
+        "alpha": 0.0387,
+        "beta": 0.9396,
+        "persistence": 0.97832,
+        "half_life": 31.6
+      },
+      "survives_all_nulls": [
+        "ACF |r| lag 66"
+      ],
+      "n_survivors": 1,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.228673,
+          "p_garch": 0.7442,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 8.461538,
+          "p_garch": 0.2259,
+          "p_shuffle": 0.7641
+        },
+        "ACF |r| lag 1": {
+          "real": 0.068977,
+          "p_garch": 0.9635,
+          "p_shuffle": 0.0199
+        },
+        "ACF |r| lag 22": {
+          "real": 0.054373,
+          "p_garch": 0.6578,
+          "p_shuffle": 0.0731
+        },
+        "ACF |r| lag 66": {
+          "real": 0.078384,
+          "p_garch": 0.0399,
+          "p_shuffle": 0.0133
+        },
+        "ACF r lag 1": {
+          "real": 0.027493,
+          "p_garch": 0.4252,
+          "p_shuffle": 0.3654
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 107.702371,
+          "p_garch": 0.897,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.595606,
+          "p_garch": 0.5116,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 39.560896,
+          "p_garch": 0.505,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.552994,
+          "p_garch": 0.598,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.708552,
+          "p_garch": 0.7641,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "1/11 statistics survive every null",
+      "last_close": 1051.3699951171875,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "SPY",
+      "n_obs": 1253,
+      "ann_return": 0.09685921676503503,
+      "ann_vol": 0.1757519848797215,
+      "sharpe": 0.5511130746621274,
+      "excess_kurtosis": 7.579336294203925,
+      "acf_abs_lag1": 0.16530729062959418,
+      "acf_signed_lag1": -0.025685660278717132,
+      "same_band_rate": 0.644426362896664,
+      "current_vol_20d": 0.2071691069918482,
+      "current_vol_60d": 0.2264246104476158,
+      "vol_ratio": 0.91,
+      "garch": {
+        "alpha": 0.11,
+        "beta": 0.8597,
+        "persistence": 0.96964,
+        "half_life": 22.5
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.175752,
+          "p_garch": 0.6844,
+          "p_shuffle": 0.8638
+        },
+        "Excess kurtosis": {
+          "real": 7.579336,
+          "p_garch": 0.2458,
+          "p_shuffle": 0.2326
+        },
+        "ACF |r| lag 1": {
+          "real": 0.165307,
+          "p_garch": 0.8505,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.14812,
+          "p_garch": 0.1794,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 66": {
+          "real": 0.065532,
+          "p_garch": 0.1462,
+          "p_shuffle": 0.0332
+        },
+        "ACF r lag 1": {
+          "real": -0.025686,
+          "p_garch": 0.4784,
+          "p_shuffle": 0.299
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 539.856408,
+          "p_garch": 0.7907,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.644426,
+          "p_garch": 0.2591,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 44.442054,
+          "p_garch": 0.2591,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.616943,
+          "p_garch": 0.1794,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.830135,
+          "p_garch": 0.5581,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 723.4099731445312,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "QQQ",
+      "n_obs": 1253,
+      "ann_return": 0.1067431201376274,
+      "ann_vol": 0.23807447119389155,
+      "sharpe": 0.44836021099756707,
+      "excess_kurtosis": 4.204157838447547,
+      "acf_abs_lag1": 0.13721559620849574,
+      "acf_signed_lag1": -0.036779049075480144,
+      "same_band_rate": 0.6631407648494712,
+      "current_vol_20d": 0.2757699788087116,
+      "current_vol_60d": 0.34245078534260165,
+      "vol_ratio": 0.81,
+      "garch": {
+        "alpha": 0.091,
+        "beta": 0.8856,
+        "persistence": 0.97666,
+        "half_life": 29.4
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.238074,
+          "p_garch": 0.6844,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 4.204158,
+          "p_garch": 0.4452,
+          "p_shuffle": 0.2791
+        },
+        "ACF |r| lag 1": {
+          "real": 0.137216,
+          "p_garch": 0.7774,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.144212,
+          "p_garch": 0.3522,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 66": {
+          "real": 0.075606,
+          "p_garch": 0.2326,
+          "p_shuffle": 0.0266
+        },
+        "ACF r lag 1": {
+          "real": -0.036779,
+          "p_garch": 0.2724,
+          "p_shuffle": 0.2591
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 516.437923,
+          "p_garch": 0.7641,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.663141,
+          "p_garch": 0.186,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 46.313957,
+          "p_garch": 0.186,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.627403,
+          "p_garch": 0.1993,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.84307,
+          "p_garch": 0.5847,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 662.52001953125,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "IWM",
+      "n_obs": 1253,
+      "ann_return": 0.04138279185578716,
+      "ann_vol": 0.22405710800053075,
+      "sharpe": 0.18469751852589802,
+      "excess_kurtosis": 1.8539170584316782,
+      "acf_abs_lag1": 0.1075661418376489,
+      "acf_signed_lag1": -0.01466168959560217,
+      "same_band_rate": 0.5541090317331163,
+      "current_vol_20d": 0.1831850762935856,
+      "current_vol_60d": 0.22662861341937196,
+      "vol_ratio": 0.81,
+      "garch": {
+        "alpha": 0.0634,
+        "beta": 0.889,
+        "persistence": 0.95236,
+        "half_life": 14.2
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.224057,
+          "p_garch": 0.8306,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 1.853917,
+          "p_garch": 0.6179,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.107566,
+          "p_garch": 0.6578,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.052674,
+          "p_garch": 0.5316,
+          "p_shuffle": 0.0664
+        },
+        "ACF |r| lag 66": {
+          "real": 0.043133,
+          "p_garch": 0.0997,
+          "p_shuffle": 0.1196
+        },
+        "ACF r lag 1": {
+          "real": -0.014662,
+          "p_garch": 0.5515,
+          "p_shuffle": 0.6645
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 120.799196,
+          "p_garch": 0.7907,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.554109,
+          "p_garch": 0.99,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 35.411314,
+          "p_garch": 0.9701,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.529321,
+          "p_garch": 0.7243,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.740615,
+          "p_garch": 0.7176,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 259.94000244140625,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "GLD",
+      "n_obs": 1253,
+      "ann_return": 0.13347488648678543,
+      "ann_vol": 0.19711424715546505,
+      "sharpe": 0.6771447950259684,
+      "excess_kurtosis": 6.517104771196678,
+      "acf_abs_lag1": 0.1572353195699099,
+      "acf_signed_lag1": -0.04338348820043887,
+      "same_band_rate": 0.6240846216436127,
+      "current_vol_20d": 0.24694096710184296,
+      "current_vol_60d": 0.2667097031154353,
+      "vol_ratio": 0.93,
+      "garch": {
+        "alpha": 0.0999,
+        "beta": 0.8763,
+        "persistence": 0.9762,
+        "half_life": 28.8
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.197114,
+          "p_garch": 0.7774,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 6.517105,
+          "p_garch": 0.2591,
+          "p_shuffle": 0.093
+        },
+        "ACF |r| lag 1": {
+          "real": 0.157235,
+          "p_garch": 0.7841,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.109141,
+          "p_garch": 0.6777,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 66": {
+          "real": 0.086201,
+          "p_garch": 0.1462,
+          "p_shuffle": 0.0133
+        },
+        "ACF r lag 1": {
+          "real": -0.043383,
+          "p_garch": 0.2392,
+          "p_shuffle": 0.1728
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 595.619847,
+          "p_garch": 0.8239,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.624085,
+          "p_garch": 0.8704,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 42.408873,
+          "p_garch": 0.8505,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.592256,
+          "p_garch": 0.8306,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.826701,
+          "p_garch": 0.9435,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 326.8800048828125,
+      "last_date": "2026-12-31"
+    },
+    {
+      "symbol": "TLT",
+      "n_obs": 1253,
+      "ann_return": -0.08650549710288598,
+      "ann_vol": 0.1546623885981764,
+      "sharpe": -0.559318253694072,
+      "excess_kurtosis": 0.6462783882725933,
+      "acf_abs_lag1": 0.13287902527240575,
+      "acf_signed_lag1": -0.04702144657532287,
+      "same_band_rate": 0.6842961757526445,
+      "current_vol_20d": 0.10410821821532999,
+      "current_vol_60d": 0.11560449078375448,
+      "vol_ratio": 0.9,
+      "garch": {
+        "alpha": 0.0287,
+        "beta": 0.9692,
+        "persistence": 0.99793,
+        "half_life": 333.8
+      },
+      "survives_all_nulls": [],
+      "n_survivors": 0,
+      "statistics": {
+        "Ann. volatility": {
+          "real": 0.154662,
+          "p_garch": 0.6312,
+          "p_shuffle": 1.0
+        },
+        "Excess kurtosis": {
+          "real": 0.646278,
+          "p_garch": 0.9169,
+          "p_shuffle": 1.0
+        },
+        "ACF |r| lag 1": {
+          "real": 0.132879,
+          "p_garch": 0.2724,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 22": {
+          "real": 0.099317,
+          "p_garch": 0.485,
+          "p_shuffle": 0.0066
+        },
+        "ACF |r| lag 66": {
+          "real": 0.112874,
+          "p_garch": 0.1661,
+          "p_shuffle": 0.0066
+        },
+        "ACF r lag 1": {
+          "real": -0.047021,
+          "p_garch": 0.1595,
+          "p_shuffle": 0.0598
+        },
+        "Ljung-Box Q(22) on |r|": {
+          "real": 469.04821,
+          "p_garch": 0.2525,
+          "p_shuffle": 0.0066
+        },
+        "Same-band rate": {
+          "real": 0.684296,
+          "p_garch": 0.0997,
+          "p_shuffle": 0.0066
+        },
+        "Lift over independence": {
+          "real": 48.429697,
+          "p_garch": 0.0997,
+          "p_shuffle": 0.0066
+        },
+        "Cramer's V": {
+          "real": 0.641254,
+          "p_garch": 0.1329,
+          "p_shuffle": 0.0066
+        },
+        "Regression R2": {
+          "real": 0.848503,
+          "p_garch": 0.3588,
+          "p_shuffle": 0.0066
+        }
+      },
+      "verdict": "NO SIGNAL \u2014 GARCH explains everything observed",
+      "last_close": 77.79000091552734,
+      "last_date": "2026-12-31"
+    }
+  ]
+}
